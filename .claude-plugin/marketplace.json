@@ -1,0 +1,27 @@
+{
+  "name": "agent-personalities",
+  "owner": {
+    "name": "Justine Ladlad",
+    "url": "https://github.com/kopon1"
+  },
+  "plugins": [
+    {
+      "name": "agent-personalities",
+      "source": "./",
+      "description": "A library of swappable personalities an AI agent can wear. Each one changes only tone and character, never intelligence or skill: gen-z, gremlin, dry-professor, hype-coach, and stoic-butler. The work stays correct, the voice changes.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Justine Ladlad",
+        "url": "https://github.com/kopon1"
+      },
+      "license": "MIT",
+      "keywords": [
+        "personality",
+        "voice",
+        "tone",
+        "character",
+        "agent"
+      ]
+    }
+  ]
+}
