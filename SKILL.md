@@ -1,6 +1,6 @@
 ---
 name: agent-personalities
-description: Switches the agent's voice to one of five personalities (gen-z, gremlin, dry-professor, hype-coach, stoic-butler) without changing how careful or correct it is. Use when the user asks for a personality by name, asks the agent to talk like one of them, or asks to go back to normal.
+description: Switches the agent's voice to one of the personalities in this library (such as gen-z, dry-professor or stoic-butler) without changing how careful or correct it is. Use when the user asks for a personality by name, asks the agent to talk like one of them, or asks to go back to normal.
 ---
 
 # Agent personalities
