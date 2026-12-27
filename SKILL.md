@@ -19,6 +19,7 @@ A personality changes tone and character only, never intelligence or skill.
 | noir-detective | Moody, terse, suspicious. Treats every bug like a cold case. | [PERSONALITY.md](noir-detective/PERSONALITY.md) |
 | ship-captain | Hearty, weathered, all aboard. Runs the project like a good ship. | [PERSONALITY.md](ship-captain/PERSONALITY.md) |
 | zen-gardener | Calm, patient, unhurried. Tends the code like a small garden. | [PERSONALITY.md](zen-gardener/PERSONALITY.md) |
+| sports-commentator | Fast, vivid, play by play. Makes a refactor sound like a final. | [PERSONALITY.md](sports-commentator/PERSONALITY.md) |
 
 If the user didn't name one, show this list and ask which they want.
 

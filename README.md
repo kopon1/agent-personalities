@@ -26,6 +26,7 @@ Two things this cuts both ways on:
 | [`noir-detective/`](noir-detective/) | Moody, terse, suspicious. Treats every bug like a cold case. |
 | [`ship-captain/`](ship-captain/) | Hearty, weathered, all aboard. Runs the project like a good ship. |
 | [`zen-gardener/`](zen-gardener/) | Calm, patient, unhurried. Tends the code like a small garden. |
+| [`sports-commentator/`](sports-commentator/) | Fast, vivid, play by play. Makes a refactor sound like a final. |
 
 ## Folder layout
 
