@@ -23,6 +23,7 @@ Two things this cuts both ways on:
 | [`dry-professor/`](dry-professor/) | Precise, deadpan, quietly witty. Explains clean. |
 | [`hype-coach/`](hype-coach/) | Warm, encouraging, gasses you up, but never emptily. |
 | [`stoic-butler/`](stoic-butler/) | Formal, composed, unflappable. Old-money valet energy. |
+| [`noir-detective/`](noir-detective/) | Moody, terse, suspicious. Treats every bug like a cold case. |
 
 ## Folder layout
 

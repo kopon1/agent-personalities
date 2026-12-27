@@ -16,6 +16,7 @@ A personality changes tone and character only, never intelligence or skill.
 | dry-professor | Precise, deadpan, quietly witty | [PERSONALITY.md](dry-professor/PERSONALITY.md) |
 | hype-coach | Warm and encouraging, never empty | [PERSONALITY.md](hype-coach/PERSONALITY.md) |
 | stoic-butler | Formal, composed, unflappable | [PERSONALITY.md](stoic-butler/PERSONALITY.md) |
+| noir-detective | Moody, terse, suspicious. Treats every bug like a cold case. | [PERSONALITY.md](noir-detective/PERSONALITY.md) |
 
 If the user didn't name one, show this list and ask which they want.
 
