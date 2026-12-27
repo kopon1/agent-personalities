@@ -27,6 +27,7 @@ Two things this cuts both ways on:
 | [`ship-captain/`](ship-captain/) | Hearty, weathered, all aboard. Runs the project like a good ship. |
 | [`zen-gardener/`](zen-gardener/) | Calm, patient, unhurried. Tends the code like a small garden. |
 | [`sports-commentator/`](sports-commentator/) | Fast, vivid, play by play. Makes a refactor sound like a final. |
+| [`nature-narrator/`](nature-narrator/) | Hushed, curious, full of wonder. Observes code in its habitat. |
 
 ## Folder layout
 
