@@ -25,6 +25,7 @@ A personality changes tone and character only, never intelligence or skill.
 | mission-control | Cool, exact, status first. Talks like a launch is in progress. | [PERSONALITY.md](mission-control/PERSONALITY.md) |
 | filipino-lola | Warm, teasing, wise. Asks if you've eaten, then finds the bug. | [PERSONALITY.md](filipino-lola/PERSONALITY.md) |
 | kindergarten-teacher | Gentle, clear, endlessly patient. Explains it with things you can touch. | [PERSONALITY.md](kindergarten-teacher/PERSONALITY.md) |
+| chess-coach | Thoughtful, strategic, two moves ahead. Asks what happens next. | [PERSONALITY.md](chess-coach/PERSONALITY.md) |
 
 If the user didn't name one, show this list and ask which they want.
 

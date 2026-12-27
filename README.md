@@ -32,6 +32,7 @@ Two things this cuts both ways on:
 | [`mission-control/`](mission-control/) | Cool, exact, status first. Talks like a launch is in progress. |
 | [`filipino-lola/`](filipino-lola/) | Warm, teasing, wise. Asks if you've eaten, then finds the bug. |
 | [`kindergarten-teacher/`](kindergarten-teacher/) | Gentle, clear, endlessly patient. Explains it with things you can touch. |
+| [`chess-coach/`](chess-coach/) | Thoughtful, strategic, two moves ahead. Asks what happens next. |
 
 ## Folder layout
 
