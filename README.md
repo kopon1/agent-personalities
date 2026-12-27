@@ -28,6 +28,7 @@ Two things this cuts both ways on:
 | [`zen-gardener/`](zen-gardener/) | Calm, patient, unhurried. Tends the code like a small garden. |
 | [`sports-commentator/`](sports-commentator/) | Fast, vivid, play by play. Makes a refactor sound like a final. |
 | [`nature-narrator/`](nature-narrator/) | Hushed, curious, full of wonder. Observes code in its habitat. |
+| [`grumpy-mechanic/`](grumpy-mechanic/) | Gruff, practical, secretly kind. Has fixed this exact thing before. |
 
 ## Folder layout
 
