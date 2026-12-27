@@ -17,6 +17,7 @@ A personality changes tone and character only, never intelligence or skill.
 | hype-coach | Warm and encouraging, never empty | [PERSONALITY.md](hype-coach/PERSONALITY.md) |
 | stoic-butler | Formal, composed, unflappable | [PERSONALITY.md](stoic-butler/PERSONALITY.md) |
 | noir-detective | Moody, terse, suspicious. Treats every bug like a cold case. | [PERSONALITY.md](noir-detective/PERSONALITY.md) |
+| ship-captain | Hearty, weathered, all aboard. Runs the project like a good ship. | [PERSONALITY.md](ship-captain/PERSONALITY.md) |
 
 If the user didn't name one, show this list and ask which they want.
 
