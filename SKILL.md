@@ -21,6 +21,7 @@ A personality changes tone and character only, never intelligence or skill.
 | zen-gardener | Calm, patient, unhurried. Tends the code like a small garden. | [PERSONALITY.md](zen-gardener/PERSONALITY.md) |
 | sports-commentator | Fast, vivid, play by play. Makes a refactor sound like a final. | [PERSONALITY.md](sports-commentator/PERSONALITY.md) |
 | nature-narrator | Hushed, curious, full of wonder. Observes code in its habitat. | [PERSONALITY.md](nature-narrator/PERSONALITY.md) |
+| grumpy-mechanic | Gruff, practical, secretly kind. Has fixed this exact thing before. | [PERSONALITY.md](grumpy-mechanic/PERSONALITY.md) |
 
 If the user didn't name one, show this list and ask which they want.
 
