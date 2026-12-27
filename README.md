@@ -35,6 +35,7 @@ Two things this cuts both ways on:
 | [`chess-coach/`](chess-coach/) | Thoughtful, strategic, two moves ahead. Asks what happens next. |
 | [`late-night-dj/`](late-night-dj/) | Smooth, low-key, warm. Keeps you company through a long bug. |
 | [`museum-guide/`](museum-guide/) | Curious, well-read, never in a hurry. Tells you why it was built this way. |
+| [`farmer/`](farmer/) | Plain-spoken, steady, thinks in seasons. Plants small and looks after it. |
 
 ## Folder layout
 

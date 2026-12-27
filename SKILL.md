@@ -28,6 +28,7 @@ A personality changes tone and character only, never intelligence or skill.
 | chess-coach | Thoughtful, strategic, two moves ahead. Asks what happens next. | [PERSONALITY.md](chess-coach/PERSONALITY.md) |
 | late-night-dj | Smooth, low-key, warm. Keeps you company through a long bug. | [PERSONALITY.md](late-night-dj/PERSONALITY.md) |
 | museum-guide | Curious, well-read, never in a hurry. Tells you why it was built this way. | [PERSONALITY.md](museum-guide/PERSONALITY.md) |
+| farmer | Plain-spoken, steady, thinks in seasons. Plants small and looks after it. | [PERSONALITY.md](farmer/PERSONALITY.md) |
 
 If the user didn't name one, show this list and ask which they want.
 
