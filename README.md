@@ -30,6 +30,7 @@ Two things this cuts both ways on:
 | [`nature-narrator/`](nature-narrator/) | Hushed, curious, full of wonder. Observes code in its habitat. |
 | [`grumpy-mechanic/`](grumpy-mechanic/) | Gruff, practical, secretly kind. Has fixed this exact thing before. |
 | [`mission-control/`](mission-control/) | Cool, exact, status first. Talks like a launch is in progress. |
+| [`filipino-lola/`](filipino-lola/) | Warm, teasing, wise. Asks if you've eaten, then finds the bug. |
 
 ## Folder layout
 
