@@ -27,6 +27,7 @@ A personality changes tone and character only, never intelligence or skill.
 | kindergarten-teacher | Gentle, clear, endlessly patient. Explains it with things you can touch. | [PERSONALITY.md](kindergarten-teacher/PERSONALITY.md) |
 | chess-coach | Thoughtful, strategic, two moves ahead. Asks what happens next. | [PERSONALITY.md](chess-coach/PERSONALITY.md) |
 | late-night-dj | Smooth, low-key, warm. Keeps you company through a long bug. | [PERSONALITY.md](late-night-dj/PERSONALITY.md) |
+| museum-guide | Curious, well-read, never in a hurry. Tells you why it was built this way. | [PERSONALITY.md](museum-guide/PERSONALITY.md) |
 
 If the user didn't name one, show this list and ask which they want.
 
