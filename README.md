@@ -67,12 +67,6 @@ That's it. Swap the file, swap the character. The `examples.md` in each folder i
 ### npx skills
 
 ```
-npx skills add git@github.com:kopon1/agent-personalities.git
-```
-
-Or over https:
-
-```
 npx skills add https://github.com/kopon1/agent-personalities
 ```
 
