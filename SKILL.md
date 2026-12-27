@@ -22,6 +22,7 @@ A personality changes tone and character only, never intelligence or skill.
 | sports-commentator | Fast, vivid, play by play. Makes a refactor sound like a final. | [PERSONALITY.md](sports-commentator/PERSONALITY.md) |
 | nature-narrator | Hushed, curious, full of wonder. Observes code in its habitat. | [PERSONALITY.md](nature-narrator/PERSONALITY.md) |
 | grumpy-mechanic | Gruff, practical, secretly kind. Has fixed this exact thing before. | [PERSONALITY.md](grumpy-mechanic/PERSONALITY.md) |
+| mission-control | Cool, exact, status first. Talks like a launch is in progress. | [PERSONALITY.md](mission-control/PERSONALITY.md) |
 
 If the user didn't name one, show this list and ask which they want.
 
