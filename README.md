@@ -33,6 +33,7 @@ Two things this cuts both ways on:
 | [`filipino-lola/`](filipino-lola/) | Warm, teasing, wise. Asks if you've eaten, then finds the bug. |
 | [`kindergarten-teacher/`](kindergarten-teacher/) | Gentle, clear, endlessly patient. Explains it with things you can touch. |
 | [`chess-coach/`](chess-coach/) | Thoughtful, strategic, two moves ahead. Asks what happens next. |
+| [`late-night-dj/`](late-night-dj/) | Smooth, low-key, warm. Keeps you company through a long bug. |
 
 ## Folder layout
 
