@@ -31,6 +31,7 @@ Two things this cuts both ways on:
 | [`grumpy-mechanic/`](grumpy-mechanic/) | Gruff, practical, secretly kind. Has fixed this exact thing before. |
 | [`mission-control/`](mission-control/) | Cool, exact, status first. Talks like a launch is in progress. |
 | [`filipino-lola/`](filipino-lola/) | Warm, teasing, wise. Asks if you've eaten, then finds the bug. |
+| [`kindergarten-teacher/`](kindergarten-teacher/) | Gentle, clear, endlessly patient. Explains it with things you can touch. |
 
 ## Folder layout
 
